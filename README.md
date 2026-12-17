@@ -33,7 +33,7 @@ Images are separate files, so `index.html` is small enough to paste into any AI 
 | **Education** | PhD (awarded 28 Nov 2023) → MSc → BSc |
 | **Teaching & Mentoring** | UCL demonstrating and tutoring, widening participation, 6 supervised students |
 | **Skills & Techniques** | Structural / Biophysical / Biochemistry / Computation / Research practice + memberships & activities |
-| **Contact** | UCL email, Google Scholar, ORCID, LinkedIn, location |
+| **Contact** | Email, Google Scholar, ORCID, LinkedIn, location |
 
 ---
 
@@ -89,7 +89,7 @@ Replace the PNG file in the repo with a new one of the same name (Add file → U
 
 | Field | Value |
 |---|---|
-| Email | xin.gao.15@ucl.ac.uk (shown in header + Contact) |
+| Email | xgaimail@proton.me (shown in header + Contact) |
 | Google Scholar | https://scholar.google.com/citations?user=3ESuTcsAAAAJ |
 | LinkedIn | linkedin.com/in/xin-gao-uk |
 | ORCID | 0000-0003-0877-0643 |
